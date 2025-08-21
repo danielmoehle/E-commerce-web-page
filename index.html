@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Web Page</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="navBar">
+        <p class="title">Sneakers</p>
+        <p class="catagories">Collections</p>
+        <P class="catagories">Men</P>
+        <p class="catagories">Woman</p>
+        <p class="catagories">About</p>
+        <p class="catagories">Contact</p>
+        <button class="cartBtn" id="cartBtn"><img src="icon-cart.svg" alt="">
+            <p class="totalCartQty" id="totalCartQty">0</p>
+        </button>
+        
+        <img src="image-avatar.png" alt=" profilePic" class="profilePic">
+    </div>
+    <hr class="lineBreak">
+    <div class="mainContentDiv">
+        <div class="photoGallaryDiv" id="photoGallaryDiv">
+            <img src="image-product-1.jpg" alt="Shoes" class="mainPic" id="mainPic">
+            <div class="smallPhotos">
+                <img src="image-product-1.jpg" alt="" class="thumbNails" id="pic1" data-index = "0">
+                <img src="image-product-2.jpg" alt="" class="thumbNails" id="pic2" data-index = "1">
+                <img src="image-product-3.jpg" alt="" class="thumbNails" id="pic3" data-index = "2">
+                <img src="image-product-4.jpg" alt="" class="thumbNails" id="pic4" data-index = "3">
+            </div>
+        </div>
+        <div class="infoDiv" id="infoDiv">
+            <p class="infoTitle">SNEAKER COMPANY</p>
+            <p class="infoName">Fall Limited Addition Sneakers</p>
+            <p class="infoDesc">These low-profile sneakers are your perfect casual wear companion.
+                Featuring a durrable rubber outer sole, they'll withstand anything the weather can offer.
+            </p>
+            <p class="infoPrice">$125.00 <span class="percentOff">50%</span></p>
+            <p class="infoOldPrice">$250.00</p>
+            <div class="infoCartDiv">
+                <div class="addMinusBtns">
+            <button class="infoBtns" id="minusBtn">-</button>
+            <p class="infoQty" id="infoQty">0</p>
+            <button class="infoBtns" id="plusBtn">+</button>
+                </div>
+            <button class="addToCartBtn" id="addToCartBtn">
+            <img src="icon-cart.svg" class="cartImg">
+            <span class="addToCartText" id="addToCartText">Add To Cart</span>            
+            </button>
+            </div>
+        </div>
+</body>
+</html>
